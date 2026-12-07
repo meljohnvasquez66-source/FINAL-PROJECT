@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add Product – Nnic Prints &amp; Crafts</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="../../css/style.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary" data-page="add-product">
+<div class="container-xxl py-3">
+  <h1 class="h5 mb-3">Nnic Prints &amp; Crafts <span class="text-secondary fw-normal">· Administrator pages</span></h1>
+  <div class="row g-3">
+    <div class="col-md-4 col-lg-3">
+      <button type="button" id="mt" class="btn btn-outline-secondary btn-sm w-100 mb-2 d-md-none text-start" data-act="menu">☰ Menu</button>
+      <div id="side" class="card p-2 sticky-md-top d-none d-md-block"></div>
+    </div>
+    <div class="col-md-8 col-lg-9" id="pg"></div>
+  </div>
+</div>
+<script>
+function saveProduct(adminID, productData) {
+  var fd = new FormData();
+  fd.append('product_name', productData.product_name);
+  fd.append('short_description', productData.short_description);
+  fd.append('product_label', productData.product_label || '');
+  fd.append('sizes', JSON.stringify(productData.sizes || []));
+  if (productData.image_file) fd.append('product_image', productData.image_file);
+  return fetch(API_BASE + '/products', {
+    method: 'POST',
+    headers: { 'Accept': 'application/json', 'X-Administrator-Id': sessionStorage.getItem('administratorID') || 'ADM-001' },
+    body: fd
+  }).then(function (res) {
+    return res.json().catch(function () { return null; }).then(function (data) {
+      if (!res.ok) throw new Error((data && data.message) || ('HTTP ' + res.status));
+      return data;
+    });
+  });
+}
+</script>
+<script src="../../js/config.js"></script>
+<script src="../../js/helpers.js"></script>
+<script src="../../js/script.js"></script>
+</body>
+</html>

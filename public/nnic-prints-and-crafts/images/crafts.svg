@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="craftBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0f5"/>
+      <stop offset="100%" stop-color="#fce4ec"/>
+    </linearGradient>
+    <filter id="shadowC" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" rx="12" fill="url(#craftBg)"/>
+
+  <!-- 1. Acrylic Keychain (Left) -->
+  <g transform="translate(45, 50)" filter="url(#shadowC)">
+    <!-- Metal Ring & Chain -->
+    <circle cx="45" cy="25" r="16" fill="none" stroke="#94a3b8" stroke-width="4"/>
+    <circle cx="45" cy="48" r="5" fill="none" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="45" cy="58" r="5" fill="none" stroke="#94a3b8" stroke-width="3"/>
+    <!-- Acrylic Body -->
+    <rect x="10" y="66" width="70" height="100" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Photo inside -->
+    <rect x="16" y="72" width="58" height="88" rx="4" fill="#f472b6"/>
+    <circle cx="45" cy="105" r="18" fill="#fbbf24"/>
+    <path d="M 20 145 Q 45 125 70 145 Z" fill="#db2777"/>
+    <text x="45" y="185" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#be185d" text-anchor="middle">Keychain</text>
+  </g>
+
+  <!-- 2. Button Pin (Center) -->
+  <g transform="translate(155, 65)" filter="url(#shadowC)">
+    <!-- Pin Circle -->
+    <circle cx="45" cy="50" r="45" fill="#f43f5e" stroke="#ffffff" stroke-width="3"/>
+    <!-- Design inside Pin -->
+    <circle cx="45" cy="50" r="38" fill="#ffe4e6"/>
+    <!-- Cute Star & Text -->
+    <polygon points="45,28 48,38 58,38 50,45 53,55 45,49 37,55 40,45 32,38 42,38" fill="#e11d48"/>
+    <text x="45" y="70" font-family="'Nunito', sans-serif" font-size="10" font-weight="bold" fill="#9f1239" text-anchor="middle">NNIC PIN</text>
+    <text x="45" y="115" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#be185d" text-anchor="middle">Button Pin</text>
+  </g>
+
+  <!-- 3. Ref Magnet (Right) -->
+  <g transform="translate(265, 55)" filter="url(#shadowC)">
+    <!-- Magnet Plate -->
+    <rect x="0" y="20" width="85" height="110" rx="6" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+    <!-- Front Laminated Photo -->
+    <rect x="3" y="15" width="85" height="110" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="8" y="20" width="75" height="75" rx="3" fill="#38bdf8"/>
+    <circle cx="45" cy="45" r="14" fill="#facc15"/>
+    <path d="M 12 85 Q 45 70 80 85 Z" fill="#0284c7"/>
+    <text x="45" y="112" font-family="'Nunito', sans-serif" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">SAMAL ISL.</text>
+    <text x="45" y="145" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#be185d" text-anchor="middle">Ref Magnet</text>
+  </g>
+
+  <!-- Badge -->
+  <rect x="80" y="255" width="240" height="28" rx="14" fill="#d81b60"/>
+  <text x="200" y="274" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Keychains • Ref Magnets • Button Pins</text>
+</svg>

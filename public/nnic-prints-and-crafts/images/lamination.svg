@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lamBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="lamShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" rx="12" fill="url(#lamBg)"/>
+
+  <!-- Laminating Machine & Sealed Pouch -->
+  <g transform="translate(60, 45)" filter="url(#lamShadow)">
+    <!-- Machine Back Body -->
+    <rect x="20" y="70" width="240" height="60" rx="8" fill="#1e293b"/>
+    <rect x="30" y="80" width="220" height="8" rx="4" fill="#0f172a"/>
+
+    <!-- Document Coming Through (Laminated) -->
+    <!-- Shiny Clear Plastic Pouch Overlay -->
+    <rect x="70" y="15" width="140" height="180" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+    <!-- Document Inside -->
+    <rect x="78" y="25" width="124" height="160" rx="4" fill="#fafafa" stroke="#e2e8f0" stroke-width="1"/>
+    <!-- Certificate Content -->
+    <circle cx="140" cy="55" r="14" fill="#f59e0b"/>
+    <polygon points="140,47 143,53 149,53 144,57 146,63 140,59 134,63 136,57 131,53 137,53" fill="#ffffff"/>
+    <line x1="95" y1="80" x2="185" y2="80" stroke="#1e3a8a" stroke-width="3" stroke-linecap="round"/>
+    <line x1="105" y1="92" x2="175" y2="92" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="95" y1="106" x2="185" y2="106" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="95" y1="118" x2="185" y2="118" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="95" y1="130" x2="155" y2="130" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Glossy Plastic Reflection Shine -->
+    <polygon points="72,17 120,17 72,120" fill="#ffffff" opacity="0.35"/>
+    <polygon points="170,17 208,17 90,193 72,193" fill="#ffffff" opacity="0.2"/>
+
+    <!-- Machine Front Roller Housing -->
+    <rect x="15" y="100" width="250" height="40" rx="8" fill="#334155" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Power & Ready Indicator Lights -->
+    <circle cx="45" cy="120" r="5" fill="#ef4444"/>
+    <circle cx="65" cy="120" r="5" fill="#22c55e"/>
+    <!-- Heat Ready Badge -->
+    <rect x="195" y="112" width="55" height="16" rx="4" fill="#0284c7"/>
+    <text x="222" y="124" font-family="'Nunito', sans-serif" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">THERMAL</text>
+  </g>
+
+  <!-- Water-Resistant & Heavy Duty Shield Icon -->
+  <g transform="translate(300, 35)">
+    <circle cx="25" cy="25" r="22" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <path d="M 25 14 L 36 19 C 36 28 25 35 25 35 C 25 35 14 28 14 19 Z" fill="#2563eb"/>
+    <polyline points="20,24 23,27 30,20" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Badge label -->
+  <rect x="95" y="255" width="210" height="26" rx="13" fill="#0284c7"/>
+  <text x="200" y="272" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Heavy-Duty Heat Lamination</text>
+</svg>

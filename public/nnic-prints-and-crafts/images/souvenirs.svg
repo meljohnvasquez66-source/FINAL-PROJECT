@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="souvBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <filter id="souvShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" rx="12" fill="url(#souvBg)"/>
+
+  <!-- Gift Box & Souvenir Favors -->
+  <g transform="translate(100, 45)" filter="url(#souvShadow)">
+    <!-- Souvenir Bag / Gift Box -->
+    <rect x="25" y="60" width="150" height="130" rx="10" fill="#a855f7" stroke="#9333ea" stroke-width="2"/>
+    <!-- Lid / Ribbon -->
+    <rect x="15" y="45" width="170" height="25" rx="6" fill="#7e22ce"/>
+    <!-- Vertical Ribbon -->
+    <rect x="88" y="45" width="24" height="145" fill="#f43f5e"/>
+    <!-- Big Ribbon Bow -->
+    <circle cx="85" cy="35" r="16" fill="none" stroke="#f43f5e" stroke-width="8"/>
+    <circle cx="115" cy="35" r="16" fill="none" stroke="#f43f5e" stroke-width="8"/>
+    <circle cx="100" cy="40" r="10" fill="#e11d48"/>
+
+    <!-- Souvenir Tag / Badge dangling -->
+    <polygon points="120,70 165,70 180,95 165,120 120,120" fill="#ffffff" stroke="#c084fc" stroke-width="1.5"/>
+    <circle cx="128" cy="95" r="3" fill="#9333ea"/>
+    <text x="148" y="90" font-family="'Nunito', sans-serif" font-size="8" font-weight="bold" fill="#7e22ce" text-anchor="middle">THANK</text>
+    <text x="148" y="103" font-family="'Nunito', sans-serif" font-size="8" font-weight="bold" fill="#7e22ce" text-anchor="middle">YOU!</text>
+  </g>
+
+  <!-- Sparkles -->
+  <polygon points="70,75 73,85 83,85 75,91 78,101 70,95 62,101 65,91 57,85 67,85" fill="#facc15"/>
+  <polygon points="325,120 328,128 336,128 330,133 332,141 325,136 318,141 320,133 314,128 322,128" fill="#ec4899"/>
+
+  <!-- Badge label -->
+  <rect x="95" y="255" width="210" height="26" rx="13" fill="#7e22ce"/>
+  <text x="200" y="272" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Customized Event Souvenirs</text>
+</svg>

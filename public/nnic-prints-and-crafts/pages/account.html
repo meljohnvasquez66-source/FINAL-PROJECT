@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NNic Prints & Crafts - Customer Account Dashboard. View order history, track deliveries, manage addresses, and view liked products.">
+  <title>Customer Account | NNic Prints &amp; Crafts</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts: Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Info Bar -->
+    <!-- Top Info Bar -->
+  <aside class="top-bar" aria-label="Business Contact Info">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <div>
+        <i class="bi bi-geo-alt-fill text-danger me-1" aria-hidden="true"></i>
+        <span>Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)</span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-envelope-fill text-danger me-1" aria-hidden="true"></i><a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a></span>
+        <span class="text-secondary d-none d-sm-inline">|</span>
+        <span class="d-none d-sm-inline"><i class="bi bi-facebook text-danger me-1" aria-hidden="true"></i>Facebook: NNic Prints &amp; Crafts</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+    <!-- Main Navigation Header -->
+  <header>
+    <nav class="navbar navbar-expand-xl navbar-custom sticky-top" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Official Brand Title -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+          <span>NNic Prints &amp; Crafts <small>Island Garden City of Samal</small></span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-xl-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services &amp; Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="featured.html">Hot &amp; Featured</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="customer-services.html">Customize Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ai-chat.html">AI Assistant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="messages.html">
+                <i class="bi bi-chat-dots me-1"></i>Messages
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="account.html">My Account</a>
+            </li>
+            <!-- Cart Button -->
+            <li class="nav-item ms-xl-2 my-2 my-xl-0">
+              <a href="cart.html" class="btn btn-nnic-primary btn-sm position-relative">
+                <i class="bi bi-cart3"></i> Cart
+                <span class="badge-cart">0</span>
+              </a>
+            </li>
+            <!-- Sign In / Register Button -->
+            <li class="nav-item nav-auth-container ms-xl-2 my-2 my-xl-0">
+              <a href="../login.html" class="btn btn-outline-danger btn-sm">
+                <i class="bi bi-person-circle me-1"></i> Sign In / Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="py-5">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="section-header text-center mx-auto mb-5" style="max-width: 750px;">
+        
+        <h1 class="section-title">Customer Account Dashboard</h1>
+        <p class="section-desc mx-auto">
+          Manage your personal profile, review current order statuses, track island delivery assignments, and view your saved items.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        
+        <!-- Account Sidebar Navigation -->
+        <div class="col-lg-3">
+          <div class="card-nnic p-3 shadow-sm account-sidebar-nav">
+            <div class="text-center p-3 border-bottom mb-3">
+              <div class="stat-icon bg-light text-danger mx-auto mb-2" style="width: 60px; height: 60px;">
+                <i class="bi bi-person-fill fs-2"></i>
+              </div>
+              <h6 class="fw-bold mb-0" id="accountProfileName">Juan Dela Cruz</h6>
+              <div class="small text-muted" id="accountProfileEmail">juan.delacruz@example.com</div>
+              <span class="badge bg-success-subtle text-success border border-success mt-1 small">Verified Customer</span>
+            </div>
+
+            <div class="nav flex-column nav-pills" id="accountTab" role="tablist">
+              <button class="nav-link active" id="orders-tab" data-bs-toggle="pill" data-bs-target="#orders-pane" type="button" role="tab">
+                <i class="bi bi-box-seam me-2"></i> Order History
+              </button>
+              <button class="nav-link" id="wishlist-tab" data-bs-toggle="pill" data-bs-target="#wishlist-pane" type="button" role="tab">
+                <i class="bi bi-heart me-2"></i> Liked Products
+              </button>
+              <button class="nav-link" id="profile-tab" data-bs-toggle="pill" data-bs-target="#profile-pane" type="button" role="tab">
+                <i class="bi bi-person-gear me-2"></i> Profile &amp; Address
+              </button>
+              <button class="nav-link" id="settings-tab" data-bs-toggle="pill" data-bs-target="#settings-pane" type="button" role="tab">
+                <i class="bi bi-sliders me-2"></i> Account Settings
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content Panes -->
+        <div class="col-lg-9">
+          <div class="tab-content" id="accountTabContent">
+            
+            <!-- Pane 1: Order History & Tracking -->
+            <div class="tab-pane fade show active" id="orders-pane" role="tabpanel">
+              <div class="card-nnic p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h5 class="fw-bold mb-0 text-dark"><i class="bi bi-clock-history text-danger me-2"></i>Recent Orders &amp; Delivery Tracking</h5>
+                  
+                </div>
+                
+                <div id="accountOrderHistoryList">
+                  <!-- Populated dynamically by script.js -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Pane 2: Liked Products / Wishlist -->
+            <div class="tab-pane fade" id="wishlist-pane" role="tabpanel">
+              <div class="card-nnic p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h5 class="fw-bold mb-0 text-dark"><i class="bi bi-heart-fill text-danger me-2"></i>Liked Products (Wishlist)</h5>
+                  <span class="badge bg-light text-dark border">ERD Entity: LIKE_PRODUCT</span>
+                </div>
+                <div id="accountWishlistContainer">
+                  <!-- Populated dynamically by script.js -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Pane 3: Profile & Delivery Details -->
+            <div class="tab-pane fade" id="profile-pane" role="tabpanel">
+              <div class="card-nnic p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h5 class="fw-bold mb-0 text-dark"><i class="bi bi-person-lines-fill text-danger me-2"></i>Personal &amp; Delivery Address</h5>
+                  <span class="badge bg-light text-dark border">ERD Entity: CLIENT</span>
+                </div>
+                <form id="profileEditForm">
+                  <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                      <label for="profileFirstName" class="form-label small fw-bold">First Name:</label>
+                      <input type="text" class="form-control" id="profileFirstName" required placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="profileLastName" class="form-label small fw-bold">Last Name:</label>
+                      <input type="text" class="form-control" id="profileLastName" required placeholder="Last Name">
+                    </div>
+                  </div>
+                  <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                      <label for="profileEmail" class="form-label small fw-bold">Email Address:</label>
+                      <input type="email" class="form-control" id="profileEmail" required placeholder="name@example.com">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="profileContact" class="form-label small fw-bold">Contact Number:</label>
+                      <input type="tel" class="form-control" id="profileContact" required placeholder="0912-345-6789">
+                    </div>
+                  </div>
+                  <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                      <label for="profileStreet" class="form-label small fw-bold">Street / Purok:</label>
+                      <input type="text" class="form-control" id="profileStreet" placeholder="e.g. Prk. 4, Rizal St.">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="profileBarangay" class="form-label small fw-bold">Barangay:</label>
+                      <input type="text" class="form-control" id="profileBarangay" placeholder="e.g. Mambago-B">
+                    </div>
+                  </div>
+                  <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                      <label for="profileCity" class="form-label small fw-bold">City / Municipality:</label>
+                      <input type="text" class="form-control" id="profileCity" value="Island Garden City of Samal">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="profileProvince" class="form-label small fw-bold">Province:</label>
+                      <input type="text" class="form-control" id="profileProvince" value="Davao del Norte">
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-nnic-primary px-4" id="saveProfileBtn">
+                    <i class="bi bi-check2-circle me-1"></i> Save Changes to Profile
+                  </button>
+                  <span id="profileStatusMsg" class="ms-3 small fw-semibold"></span>
+                </form>
+              </div>
+            </div>
+
+            <!-- Pane 4: Settings -->
+            <div class="tab-pane fade" id="settings-pane" role="tabpanel">
+              <div class="card-nnic p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h5 class="fw-bold mb-0 text-dark"><i class="bi bi-shield-lock text-danger me-2"></i>Account Security &amp; Password</h5>
+                  <span class="badge bg-light text-dark border">Security Center</span>
+                </div>
+                <form id="passwordEditForm" style="max-width: 500px;">
+                  <div class="mb-3">
+                    <label for="settingsCurrentPass" class="form-label small fw-bold">Current Password:</label>
+                    <input type="password" class="form-control" id="settingsCurrentPass" required placeholder="Enter your current password">
+                  </div>
+                  <div class="mb-3">
+                    <label for="settingsNewPass" class="form-label small fw-bold">New Password:</label>
+                    <input type="password" class="form-control" id="settingsNewPass" required placeholder="Enter new strong password">
+                  </div>
+                  <div class="mb-3">
+                    <label for="settingsConfirmPass" class="form-label small fw-bold">Confirm New Password:</label>
+                    <input type="password" class="form-control" id="settingsConfirmPass" required placeholder="Re-enter new password">
+                  </div>
+                  <div class="form-check form-switch mb-4">
+                    <input class="form-check-input" type="checkbox" id="emailNotif" checked>
+                    <label class="form-check-label small" for="emailNotif">Receive SMS/Email Order Status Updates</label>
+                  </div>
+                  <button type="submit" class="btn btn-outline-danger px-4" id="updatePasswordBtn">
+                    <i class="bi bi-key-fill me-1"></i> Update Password
+                  </button>
+                  <span id="passwordStatusMsg" class="ms-3 small fw-semibold"></span>
+                </form>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5 col-md-6">
+          <h5 class="text-white fw-bold mb-2">NNic Prints &amp; Crafts</h5>
+          <p class="mb-3">
+            Your premier destination for reliable photocopying, rush photo ID sets, document printing, and personalized keepsakes while empowering homegrown micro-enterprises in Samal Island.
+          </p>
+          <div class="small text-secondary">
+            <i class="bi bi-geo-alt-fill text-danger me-1"></i> Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-white fw-bold mb-2">Quick Links</h5>
+          <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a href="services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Services &amp; Pricing</a></li>
+            <li><a href="shop.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Product Shop</a></li>
+            <li><a href="featured.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Hot &amp; Featured</a></li>
+            <li><a href="customer-services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Customize Services</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="text-white fw-bold mb-2">Business Coordinates</h5>
+          <div class="d-flex flex-column gap-2">
+            <p class="mb-0">
+              <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+              <span>Prk. 1-B, Brgy. Mambago-B, IGACOS</span>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-envelope-fill text-danger me-2"></i>
+              <a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-facebook text-danger me-2"></i>
+              <span>Facebook: NNic Prints &amp; Crafts</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+        <div>&copy; 2026 NNic Prints &amp; Crafts. All Rights Reserved.</div>
+        <div>Island Garden City of Samal, Davao del Norte</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../features/shop-modal.js"></script>
+</body>
+</html>

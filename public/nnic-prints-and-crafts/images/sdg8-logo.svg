@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <!-- UN SDG 8 Burgundy Background -->
+  <rect width="300" height="300" rx="16" fill="#a21942"/>
+  
+  <!-- Number 8 -->
+  <text x="35" y="80" font-family="'Helvetica Neue', Arial, sans-serif" font-size="70" font-weight="900" fill="#ffffff">8</text>
+
+  <!-- Title Text -->
+  <text x="35" y="115" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" letter-spacing="0.5">DECENT WORK AND</text>
+  <text x="35" y="135" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" letter-spacing="0.5">ECONOMIC GROWTH</text>
+
+  <!-- Growth Line Graphic & Arrow -->
+  <g transform="translate(40, 160)">
+    <!-- Ascending bars -->
+    <rect x="20" y="70" width="22" height="35" rx="3" fill="#ffffff"/>
+    <rect x="55" y="50" width="22" height="55" rx="3" fill="#ffffff"/>
+    <rect x="90" y="30" width="22" height="75" rx="3" fill="#ffffff"/>
+    <rect x="125" y="10" width="22" height="95" rx="3" fill="#ffffff"/>
+    
+    <!-- Dynamic zig-zag upward arrow -->
+    <path d="M 10 70 L 60 45 L 105 25 L 170 -10" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="175,-15 150,-10 165,15" fill="#ffffff"/>
+  </g>
+</svg>

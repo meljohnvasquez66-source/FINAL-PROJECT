@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login or create an account at Nnic Prints & Crafts.">
+
+    <title>Login | Nnic Prints & Crafts</title>
+
+    <link rel="icon" type="image/svg+xml" href="images/nnic-logo.svg">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Existing stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-body">
+
+<main class="auth-page">
+    <div class="auth-card">
+        <div class="row g-0">
+
+            <!-- Branding Panel -->
+            <section class="col-md-5 auth-brand-panel">
+
+                <img
+                    src="images/nnic-logo.svg"
+                    alt="Nnic Prints & Crafts Logo"
+                    class="auth-logo"
+                    onerror="this.onerror=null; this.src='images/logo.svg';"
+                >
+
+                <h1>Your Ideas,<br>Printed with Love.</h1>
+
+                <p class="mt-3 mb-4">
+                    Welcome to Nnic Prints & Crafts! Your local destination
+                    for affordable printing, personalized stickers, and
+                    creative keepsakes.
+                </p>
+
+                <div class="brand-feature">
+                    <i class="bi bi-heart-fill"></i>
+                    <span>Made with care and creativity</span>
+                </div>
+
+                <div class="brand-feature">
+                    <i class="bi bi-printer-fill"></i>
+                    <span>Quality printing at affordable prices</span>
+                </div>
+
+                <div class="brand-feature">
+                    <i class="bi bi-stars"></i>
+                    <span>Personalized prints made for you</span>
+                </div>
+
+            </section>
+
+            <!-- Login and Registration Panel -->
+            <section class="col-md-7 auth-form-panel">
+
+                <a href="pages/index.html" class="auth-back-link">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Back to Home</span>
+                </a>
+
+                <!-- Login / Create Account Tabs -->
+                <ul class="nav auth-tabs" id="authTabs" role="tablist">
+
+                    <li class="nav-item flex-fill" role="presentation">
+                        <button
+                            class="nav-link active w-100"
+                            id="login-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#login-panel"
+                            type="button"
+                            role="tab"
+                            aria-controls="login-panel"
+                            aria-selected="true">
+                            Login
+                        </button>
+                    </li>
+
+                    <li class="nav-item flex-fill" role="presentation">
+                        <button
+                            class="nav-link w-100"
+                            id="register-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#register-panel"
+                            type="button"
+                            role="tab"
+                            aria-controls="register-panel"
+                            aria-selected="false">
+                            Create Account
+                        </button>
+                    </li>
+
+                </ul>
+
+                <div class="tab-content" id="authTabContent">
+
+                    <!-- LOGIN PANEL -->
+                    <div
+                        class="tab-pane fade show active"
+                        id="login-panel"
+                        role="tabpanel"
+                        aria-labelledby="login-tab"
+                        tabindex="0">
+
+                        <h2 class="auth-heading">Welcome Back!</h2>
+
+                        <p class="auth-subtitle">
+                            Login to your Nnic account.
+                        </p>
+
+                        <div id="loginAlert" class="alert d-none small py-2 px-3 mb-3" role="alert"></div>
+
+                        <form id="loginForm" autocomplete="on">
+
+                            <div class="mb-3">
+                                <label for="loginEmail" class="form-label">
+                                    Email Address
+                                </label>
+
+                                <div class="auth-input-icon">
+                                    <i class="bi bi-envelope"></i>
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        id="loginEmail"
+                                        name="email"
+                                        placeholder="Enter your email address"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <label for="loginPassword" class="form-label">
+                                        Password
+                                    </label>
+
+                                    <a href="javascript:void(0)" class="small text-decoration-none" style="color: #d81b60;" onclick="alert('Please contact store administrator at nnicprintsandcraft@gmail.com for password reset assistance.');">
+                                        Forgot password?
+                                    </a>
+                                </div>
+
+                                <div class="auth-input-icon">
+                                    <i class="bi bi-lock"></i>
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        id="loginPassword"
+                                        name="password"
+                                        placeholder="Enter your password"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-4">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="rememberMe">
+
+                                <label class="form-check-label small" for="rememberMe">
+                                    Remember me
+                                </label>
+                            </div>
+
+                            <button type="submit" id="loginSubmitBtn" class="btn btn-nnic-primary w-100">
+                                <span>Continue</span>
+                                <i class="bi bi-arrow-right ms-2"></i>
+                            </button>
+
+                        </form>
+
+                        <div class="auth-divider">OR</div>
+
+                        <p class="auth-footer">
+                            Don't have an account?
+                            <a href="#register-panel"
+                               id="switchToRegisterLink"
+                               data-bs-toggle="tab"
+                               data-bs-target="#register-panel"
+                               role="tab"
+                               aria-controls="register-panel">
+                                Create one
+                            </a>
+                        </p>
+
+                    </div>
+
+                    <!-- CREATE ACCOUNT PANEL -->
+                    <div
+                        class="tab-pane fade"
+                        id="register-panel"
+                        role="tabpanel"
+                        aria-labelledby="register-tab"
+                        tabindex="0">
+
+                        <h2 class="auth-heading">Create Account</h2>
+
+                        <p class="auth-subtitle">
+                            Join Nnic Prints & Crafts today!
+                        </p>
+
+                        <div id="registerAlert" class="alert d-none small py-2 px-3 mb-3" role="alert"></div>
+
+                        <form id="registerForm" autocomplete="on">
+
+                            <div class="row g-3">
+
+                                <div class="col-sm-6">
+                                    <label for="firstName" class="form-label">
+                                        First Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="firstName"
+                                        name="firstName"
+                                        placeholder="First name"
+                                        required>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label for="lastName" class="form-label">
+                                        Last Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="lastName"
+                                        name="lastName"
+                                        placeholder="Last name"
+                                        required>
+                                </div>
+
+                                <div class="col-sm-4">
+                                    <label for="age" class="form-label">
+                                        Age
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        class="form-control"
+                                        id="age"
+                                        name="age"
+                                        min="1"
+                                        max="120"
+                                        placeholder="Age">
+                                </div>
+
+                                <div class="col-sm-8">
+                                    <label for="location" class="form-label">
+                                        Location
+                                    </label>
+
+                                    <div class="auth-input-icon">
+                                        <i class="bi bi-geo-alt"></i>
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="location"
+                                            name="location"
+                                            placeholder="City / Municipality"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="contactNumber" class="form-label">
+                                        Contact Number
+                                    </label>
+
+                                    <div class="auth-input-icon">
+                                        <i class="bi bi-telephone"></i>
+                                        <input
+                                            type="tel"
+                                            class="form-control"
+                                            id="contactNumber"
+                                            name="contactNumber"
+                                            placeholder="09XX XXX XXXX"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="registerEmail" class="form-label">
+                                        Email Address
+                                    </label>
+
+                                    <div class="auth-input-icon">
+                                        <i class="bi bi-envelope"></i>
+                                        <input
+                                            type="email"
+                                            class="form-control"
+                                            id="registerEmail"
+                                            name="email"
+                                            placeholder="Enter your email address"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="registerPassword" class="form-label">
+                                        Password
+                                    </label>
+
+                                    <div class="auth-input-icon">
+                                        <i class="bi bi-lock"></i>
+                                        <input
+                                            type="password"
+                                            class="form-control"
+                                            id="registerPassword"
+                                            name="password"
+                                            placeholder="Create a password"
+                                            minlength="4"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="confirmPassword" class="form-label">
+                                        Confirm Password
+                                    </label>
+
+                                    <div class="auth-input-icon">
+                                        <i class="bi bi-shield-lock"></i>
+                                        <input
+                                            type="password"
+                                            class="form-control"
+                                            id="confirmPassword"
+                                            name="confirmPassword"
+                                            placeholder="Confirm your password"
+                                            minlength="4"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <button type="submit" id="registerSubmitBtn" class="btn btn-nnic-primary w-100">
+                                        <span>Create Account</span>
+                                        <i class="bi bi-arrow-right ms-2"></i>
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                        <p class="auth-footer">
+                            Already have an account?
+                            <a href="#login-panel"
+                               id="switchToLoginLink"
+                               data-bs-toggle="tab"
+                               data-bs-target="#login-panel"
+                               role="tab"
+                               aria-controls="login-panel">
+                                Login
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+                    <small class="text-secondary">
+                        &copy; 2026 Nnic Prints & Crafts. All rights reserved.
+                    </small>
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+</main>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Authentication & Database Logic -->
+<script>
+(function() {
+    // API endpoint resolver
+    const API_CLIENT_BASE = (function() {
+        const p = window.location.pathname;
+        const idx = p.indexOf('/public/');
+        if (idx !== -1) {
+            return p.substring(0, idx + '/public'.length) + '/api/client';
+        }
+        return '/api/client';
+    })();
+
+    // Tab switcher links
+    const registerTabBtn = document.getElementById('register-tab');
+    const loginTabBtn = document.getElementById('login-tab');
+    const switchToRegister = document.getElementById('switchToRegisterLink');
+    const switchToLogin = document.getElementById('switchToLoginLink');
+
+    if (switchToRegister && registerTabBtn) {
+        switchToRegister.addEventListener('click', function(e) {
+            e.preventDefault();
+            const tab = new bootstrap.Tab(registerTabBtn);
+            tab.show();
+        });
+    }
+
+    if (switchToLogin && loginTabBtn) {
+        switchToLogin.addEventListener('click', function(e) {
+            e.preventDefault();
+            const tab = new bootstrap.Tab(loginTabBtn);
+            tab.show();
+        });
+    }
+
+    // Check URL hash for direct tab activation (e.g. login.html#register)
+    if (window.location.hash === '#register' || window.location.hash === '#create-account') {
+        if (registerTabBtn) {
+            const tab = new bootstrap.Tab(registerTabBtn);
+            tab.show();
+        }
+    }
+
+    // Alert helper
+    function showAlert(alertEl, msg, isSuccess) {
+        if (!alertEl) return;
+        alertEl.classList.remove('d-none', 'alert-success', 'alert-danger');
+        alertEl.classList.add(isSuccess ? 'alert-success' : 'alert-danger');
+        alertEl.innerHTML = (isSuccess ? '<i class="bi bi-check-circle-fill me-2"></i>' : '<i class="bi bi-exclamation-triangle-fill me-2"></i>') + msg;
+    }
+
+    function clearAlert(alertEl) {
+        if (!alertEl) return;
+        alertEl.classList.add('d-none');
+        alertEl.innerHTML = '';
+    }
+
+    // 1. LOGIN HANDLER
+    const loginForm = document.getElementById('loginForm');
+    const loginAlert = document.getElementById('loginAlert');
+    const loginSubmitBtn = document.getElementById('loginSubmitBtn');
+
+    if (loginForm) {
+        loginForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            clearAlert(loginAlert);
+
+            const email = document.getElementById('loginEmail').value.trim();
+            const password = document.getElementById('loginPassword').value;
+
+            if (!email || !password) {
+                showAlert(loginAlert, 'Please enter your email and password.', false);
+                return;
+            }
+
+            const origBtnHtml = loginSubmitBtn.innerHTML;
+            loginSubmitBtn.disabled = true;
+            loginSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Signing in...';
+
+            try {
+                const res = await fetch(API_CLIENT_BASE + '/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({ email: email, password: password })
+                });
+
+                const data = await res.json();
+
+                if (res.ok && data.status === 'success') {
+                    // Save client user details into session/local storage
+                    const client = data.client;
+                    try {
+                        localStorage.setItem('nnic_client_user', JSON.stringify(client));
+                        sessionStorage.setItem('nnic_client_user', JSON.stringify(client));
+                        localStorage.setItem('nnic_current_user', JSON.stringify(client));
+                        sessionStorage.setItem('nnic_current_user', JSON.stringify(client));
+                        sessionStorage.setItem('client_id', client.id || client.clientId);
+                        sessionStorage.setItem('client_name', client.name || client.fullName);
+                        sessionStorage.setItem('client_email', client.email);
+                    } catch (e) {}
+
+                    showAlert(loginAlert, 'Welcome back, ' + (client.firstName || client.name) + '! Redirecting to store...', true);
+
+                    setTimeout(function() {
+                        window.location.href = 'pages/index.html';
+                    }, 800);
+                } else {
+                    showAlert(loginAlert, data.message || 'Invalid email address or password. Please try again.', false);
+                    loginSubmitBtn.disabled = false;
+                    loginSubmitBtn.innerHTML = origBtnHtml;
+                }
+            } catch (err) {
+                showAlert(loginAlert, 'Unable to connect to server. Please check your network or try again.', false);
+                loginSubmitBtn.disabled = false;
+                loginSubmitBtn.innerHTML = origBtnHtml;
+            }
+        });
+    }
+
+    // 2. CREATE ACCOUNT HANDLER
+    const registerForm = document.getElementById('registerForm');
+    const registerAlert = document.getElementById('registerAlert');
+    const registerSubmitBtn = document.getElementById('registerSubmitBtn');
+
+    if (registerForm) {
+        registerForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            clearAlert(registerAlert);
+
+            const firstName = document.getElementById('firstName').value.trim();
+            const lastName = document.getElementById('lastName').value.trim();
+            const age = document.getElementById('age').value.trim();
+            const location = document.getElementById('location').value.trim();
+            const contactNumber = document.getElementById('contactNumber').value.trim();
+            const email = document.getElementById('registerEmail').value.trim();
+            const password = document.getElementById('registerPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+
+            if (!firstName || !lastName) {
+                showAlert(registerAlert, 'Please enter both your first and last name.', false);
+                return;
+            }
+
+            if (!contactNumber) {
+                showAlert(registerAlert, 'Please enter your contact number.', false);
+                return;
+            }
+
+            if (!location) {
+                showAlert(registerAlert, 'Please enter your location (City / Municipality).', false);
+                return;
+            }
+
+            if (password !== confirmPassword) {
+                showAlert(registerAlert, 'Passwords do not match. Please re-enter.', false);
+                return;
+            }
+
+            if (password.length < 4) {
+                showAlert(registerAlert, 'Password must be at least 4 characters long.', false);
+                return;
+            }
+
+            const origBtnHtml = registerSubmitBtn.innerHTML;
+            registerSubmitBtn.disabled = true;
+            registerSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Creating Account...';
+
+            const payload = {
+                firstName: firstName,
+                lastName: lastName,
+                age: age,
+                location: location,
+                contactNumber: contactNumber,
+                email: email,
+                password: password
+            };
+
+            try {
+                const res = await fetch(API_CLIENT_BASE + '/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await res.json();
+
+                if ((res.status === 200 || res.status === 201) && data.status === 'success') {
+                    const client = data.client;
+                    try {
+                        localStorage.setItem('nnic_client_user', JSON.stringify(client));
+                        sessionStorage.setItem('nnic_client_user', JSON.stringify(client));
+                        localStorage.setItem('nnic_current_user', JSON.stringify(client));
+                        sessionStorage.setItem('nnic_current_user', JSON.stringify(client));
+                        sessionStorage.setItem('client_id', client.id || client.clientId);
+                        sessionStorage.setItem('client_name', client.name || client.fullName);
+                        sessionStorage.setItem('client_email', client.email);
+                    } catch (e) {}
+
+                    showAlert(registerAlert, 'Account created successfully! Welcome to NNic Prints & Crafts, ' + (client.firstName || firstName) + '! Redirecting...', true);
+
+                    setTimeout(function() {
+                        window.location.href = 'pages/index.html';
+                    }, 1000);
+                } else {
+                    showAlert(registerAlert, data.message || 'Registration failed. Please check your information.', false);
+                    registerSubmitBtn.disabled = false;
+                    registerSubmitBtn.innerHTML = origBtnHtml;
+                }
+            } catch (err) {
+                showAlert(registerAlert, 'Unable to connect to registration server. Please try again.', false);
+                registerSubmitBtn.disabled = false;
+                registerSubmitBtn.innerHTML = origBtnHtml;
+            }
+        });
+    }
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="idBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    <filter id="photoShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" rx="16" fill="url(#idBg)"/>
+
+  <!-- Photo ID Sheet Mockup -->
+  <rect x="50" y="30" width="300" height="225" rx="8" fill="#ffffff" stroke="#f43f5e" stroke-width="2" filter="url(#photoShadow)"/>
+
+  <!-- Package B Layout (2x2 and 1x1 grid) -->
+  <!-- 2x2 Photos -->
+  <g transform="translate(70, 48)">
+    <!-- Photo 1 (2x2) -->
+    <rect x="0" y="0" width="70" height="70" rx="3" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="35" cy="25" r="14" fill="#0284c7"/>
+    <path d="M 12 65 C 12 45 58 45 58 65 Z" fill="#0369a1"/>
+    <text x="35" y="82" font-family="'Nunito', sans-serif" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">2x2</text>
+
+    <!-- Photo 2 (2x2) -->
+    <rect x="85" y="0" width="70" height="70" rx="3" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="120" cy="25" r="14" fill="#0284c7"/>
+    <path d="M 97 65 C 97 45 143 45 143 65 Z" fill="#0369a1"/>
+    <text x="120" y="82" font-family="'Nunito', sans-serif" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">2x2</text>
+
+    <!-- Photo 3 (2x2) -->
+    <rect x="170" y="0" width="70" height="70" rx="3" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="205" cy="25" r="14" fill="#0284c7"/>
+    <path d="M 182 65 C 182 45 228 45 228 65 Z" fill="#0369a1"/>
+    <text x="205" y="82" font-family="'Nunito', sans-serif" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">2x2</text>
+  </g>
+
+  <!-- 1x1 Photos Row -->
+  <g transform="translate(70, 150)">
+    <!-- 4 pcs 1x1 -->
+    <rect x="0" y="0" width="45" height="45" rx="2" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="22.5" cy="18" r="9" fill="#059669"/>
+    <path d="M 8 42 C 8 30 37 30 37 42 Z" fill="#047857"/>
+
+    <rect x="65" y="0" width="45" height="45" rx="2" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="87.5" cy="18" r="9" fill="#059669"/>
+    <path d="M 73 42 C 73 30 102 30 102 42 Z" fill="#047857"/>
+
+    <rect x="130" y="0" width="45" height="45" rx="2" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="152.5" cy="18" r="9" fill="#059669"/>
+    <path d="M 138 42 C 138 30 167 30 167 42 Z" fill="#047857"/>
+
+    <rect x="195" y="0" width="45" height="45" rx="2" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="217.5" cy="18" r="9" fill="#059669"/>
+    <path d="M 203 42 C 203 30 232 30 232 42 Z" fill="#047857"/>
+    <text x="120" y="60" font-family="'Nunito', sans-serif" font-size="11" font-weight="bold" fill="#047857" text-anchor="middle">4 pcs 1x1 Photos</text>
+  </g>
+
+  <!-- Badge for features -->
+  <rect x="100" y="260" width="200" height="28" rx="14" fill="#e11d48"/>
+  <text x="200" y="278" font-family="'Nunito', sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Passport, 2x2, 1x1 + Formal Attire</text>
+</svg>

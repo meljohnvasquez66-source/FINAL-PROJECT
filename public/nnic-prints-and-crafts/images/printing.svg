@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="printBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    <filter id="shadowP" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#ec4899" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" rx="16" fill="url(#printBg)"/>
+
+  <!-- High-res Document Mockup with vibrant colors -->
+  <g filter="url(#shadowP)">
+    <!-- Back Page -->
+    <rect x="80" y="55" width="160" height="210" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" transform="rotate(-6 160 160)"/>
+    
+    <!-- Front Page -->
+    <rect x="140" y="45" width="170" height="225" rx="6" fill="#ffffff" stroke="#f472b6" stroke-width="2"/>
+    
+    <!-- Document Header / Image preview inside doc -->
+    <rect x="155" y="60" width="140" height="55" rx="4" fill="#fbcfe8"/>
+    <circle cx="180" cy="80" r="12" fill="#ec4899" opacity="0.7"/>
+    <polygon points="190,95 210,75 235,95" fill="#f43f5e" opacity="0.6"/>
+    <polygon points="225,95 245,80 275,95" fill="#db2777" opacity="0.6"/>
+    
+    <!-- Document Text Lines -->
+    <rect x="155" y="125" width="80" height="8" rx="2" fill="#be185d"/>
+    <rect x="155" y="140" width="140" height="4" rx="2" fill="#94a3b8"/>
+    <rect x="155" y="149" width="125" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="155" y="158" width="135" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="155" y="167" width="90" height="4" rx="2" fill="#cbd5e1"/>
+
+    <!-- Bar Chart Graphic inside doc -->
+    <rect x="155" y="185" width="18" height="40" rx="2" fill="#06b6d4"/>
+    <rect x="180" y="195" width="18" height="30" rx="2" fill="#3b82f6"/>
+    <rect x="205" y="175" width="18" height="50" rx="2" fill="#ec4899"/>
+    <rect x="230" y="190" width="18" height="35" rx="2" fill="#10b981"/>
+    <line x1="150" y1="230" x2="280" y2="230" stroke="#64748b" stroke-width="1.5"/>
+
+    <!-- CMYK Quality Ink Dots -->
+    <circle cx="255" cy="250" r="6" fill="#00ffff"/>
+    <circle cx="268" cy="250" r="6" fill="#ff00ff"/>
+    <circle cx="281" cy="250" r="6" fill="#ffff00"/>
+    <circle cx="294" cy="250" r="6" fill="#000000"/>
+  </g>
+
+  <!-- Service pill -->
+  <rect x="110" y="255" width="180" height="30" rx="15" fill="#db2777"/>
+  <text x="200" y="275" font-family="'Nunito', sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">A4 High-Quality Document Printing</text>
+</svg>

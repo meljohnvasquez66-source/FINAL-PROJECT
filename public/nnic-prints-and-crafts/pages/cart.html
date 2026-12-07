@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NNic Prints & Crafts - Shopping Cart & Checkout. Review selected prints, configure pickup/delivery, and submit order requests.">
+  <title>Cart &amp; Checkout | NNic Prints &amp; Crafts</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts: Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    @media print {
+      body * {
+        visibility: hidden !important;
+      }
+      #printableReceiptArea, #printableReceiptArea * {
+        visibility: visible !important;
+      }
+      #printableReceiptArea {
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 24px !important;
+        background: #ffffff !important;
+      }
+      .modal {
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+      .modal-dialog {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+      }
+      .modal-header, .modal-footer, .btn-close, .modal-backdrop {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Info Bar -->
+    <!-- Top Info Bar -->
+  <aside class="top-bar" aria-label="Business Contact Info">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <div>
+        <i class="bi bi-geo-alt-fill text-danger me-1" aria-hidden="true"></i>
+        <span>Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)</span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-envelope-fill text-danger me-1" aria-hidden="true"></i><a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a></span>
+        <span class="text-secondary d-none d-sm-inline">|</span>
+        <span class="d-none d-sm-inline"><i class="bi bi-facebook text-danger me-1" aria-hidden="true"></i>Facebook: NNic Prints &amp; Crafts</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+    <!-- Main Navigation Header -->
+  <header>
+    <nav class="navbar navbar-expand-xl navbar-custom sticky-top" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Official Brand Title -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+          <span>NNic Prints &amp; Crafts <small>Island Garden City of Samal</small></span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-xl-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services &amp; Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="featured.html">Hot &amp; Featured</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="customer-services.html">Customize Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ai-chat.html">AI Assistant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="messages.html">
+                <i class="bi bi-chat-dots me-1"></i>Messages
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="account.html">My Account</a>
+            </li>
+            <!-- Cart Button -->
+            <li class="nav-item ms-xl-2 my-2 my-xl-0">
+              <a href="cart.html" class="btn btn-nnic-primary btn-sm position-relative active">
+                <i class="bi bi-cart3"></i> Cart
+                <span class="badge-cart">0</span>
+              </a>
+            </li>
+            <!-- Sign In / Register Button -->
+            <li class="nav-item nav-auth-container ms-xl-2 my-2 my-xl-0">
+              <a href="../login.html" class="btn btn-outline-danger btn-sm">
+                <i class="bi bi-person-circle me-1"></i> Sign In / Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="py-5">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="section-header text-center mx-auto mb-4" style="max-width: 750px;">
+        <span class="section-badge"><i class="bi bi-cart-check me-1"></i> Order Management</span>
+        <h1 class="section-title">Shopping Cart &amp; Checkout</h1>
+        <p class="section-desc mx-auto">
+          Review your selected printing services and handcrafted products, specify pickup or local delivery, and submit your order request.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        
+        <!-- Cart Items List Column -->
+        <div class="col-lg-7">
+          <div class="card-nnic p-4 mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h5 class="fw-bold mb-0 text-dark">Selected Items &amp; Services</h5>
+              <a href="shop.html" class="btn btn-sm btn-outline-secondary">Continue Shopping</a>
+            </div>
+
+            <!-- Dynamic Cart Items List -->
+            <div id="cartItemsList">
+              <!-- Rendered by js/script.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Checkout & Fulfillment Form Column -->
+        <div class="col-lg-5" id="checkoutSummaryBox">
+          <div class="checkout-card sticky-top" style="top: 100px;">
+            <h5 class="fw-bold mb-3 text-dark"><i class="bi bi-clipboard2-check text-danger me-2"></i>Checkout Details</h5>
+
+            <form id="checkoutForm">
+              <!-- Customer Info -->
+              <div class="mb-3">
+                <label for="custFullName" class="form-label small fw-bold">Full Name:</label>
+                <input type="text" class="form-control form-control-sm" id="custFullName" required placeholder="e.g. Juan Dela Cruz">
+              </div>
+
+              <div class="row g-2 mb-3">
+                <div class="col-md-6">
+                  <label for="custPhone" class="form-label small fw-bold">Contact Number:</label>
+                  <input type="tel" class="form-control form-control-sm" id="custPhone" required placeholder="0912-345-6789">
+                </div>
+                <div class="col-md-6">
+                  <label for="custEmail" class="form-label small fw-bold">Email Address:</label>
+                  <input type="email" class="form-control form-control-sm" id="custEmail" required placeholder="name@example.com">
+                </div>
+              </div>
+
+              <!-- Fulfillment Method -->
+              <div class="mb-3">
+                <label class="form-label small fw-bold d-block">Fulfillment Option:</label>
+                <div class="d-flex gap-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="fulfillOpt" id="fulfillPickup" value="pickup" checked>
+                    <label class="form-check-label small" for="fulfillPickup">
+                      In-Store Pickup (Mambago-B)
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="fulfillOpt" id="fulfillDelivery" value="delivery">
+                    <label class="form-check-label small" for="fulfillDelivery">
+                      Local Rider Delivery
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Delivery Address (Toggled) -->
+              <div class="mb-3 d-none" id="deliveryAddressBox">
+                <label for="custAddress" class="form-label small fw-bold">The rider will call you for location information:</label>
+              </div>
+
+              <!-- Payment Method -->
+              <div class="mb-3">
+                <label class="form-label small fw-bold d-block">Payment Method:</label>
+                <div class="d-flex gap-3 mb-2">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="payOpt" id="payGcash" value="gcash" checked>
+                    <label class="form-check-label small" for="payGcash">
+                      GCash (Instant Verification)
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="payOpt" id="payCash" value="cash">
+                    <label class="form-check-label small" for="payCash">
+                      Cash on Pickup / Delivery
+                    </label>
+                  </div>
+                </div>
+
+                <!-- GCash QR Box -->
+                <div class="p-3 bg-light rounded text-center mb-2" id="gcashQrBox">
+                  <div class="small fw-bold text-danger mb-1">Official GCash Account</div>
+                  <div class="mb-2"><div class="small text-muted">Send your GCash payment to:</div><div class="fs-5 fw-bold text-dark">0912-345-6789</div><div class="small text-muted">NNic Prints</div></div>
+                  
+                  <div class="mt-2">
+                    <label for="paymentProofUpload" class="form-label small fw-bold text-start d-block mb-1">
+                      Upload Proof of Payment (Screenshot):
+                    </label>
+                    <input type="file" class="form-control form-control-sm" id="paymentProofUpload" accept="image/*">
+                    <div id="proofPreviewWrapper" class="d-none mt-2">
+                      <span class="small text-success d-block mb-1"><i class="bi bi-check-circle"></i> File selected:</span>
+                      <img id="proofPreviewImg" src="" alt="Proof Preview" style="max-height: 80px;" class="rounded border">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Order Summary Figures -->
+              <div class="p-3 bg-light rounded mb-3">
+                <div class="d-flex justify-content-between small text-muted mb-1">
+                  <span>Subtotal:</span>
+                  <span id="cartSubtotalAmount">₱0.00</span>
+                </div>
+                <div class="d-flex justify-content-between small text-muted mb-2">
+                  <span>Delivery Fee:</span>
+                  <span id="cartDeliveryFeeAmount" class="fw-semibold text-secondary">₱0.00 (In-Store Pickup)</span>
+                </div>
+                <hr class="my-1">
+                <div class="d-flex justify-content-between fw-bold text-dark fs-5">
+                  <span>Total Amount:</span>
+                  <span class="text-danger" id="cartTotalAmount">₱0.00</span>
+                </div>
+              </div>
+
+              <!-- Submit Order Button -->
+              <button type="submit" class="btn btn-nnic-primary w-100 py-2 fw-bold">
+                <i class="bi bi-bag-check-fill me-1"></i> Submit Order Request
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Printable Order Receipt Modal -->
+  <div class="modal fade" id="receiptModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title fw-bold"><i class="bi bi-check2-circle me-2"></i>Order Request Submitted!</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4" id="printableReceiptArea">
+          <!-- Receipt Header -->
+          <div class="text-center mb-3 pb-2 border-bottom">
+            <h4 class="fw-bold text-danger mb-1"><i class="bi bi-printer-fill me-2"></i>NNic Prints &amp; Crafts</h4>
+            <div class="text-muted small">Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS), Davao del Norte</div>
+            <div class="text-muted small">Contact: 0912-345-6789 &middot; Email: nnicprintsandcraft@gmail.com</div>
+            <div class="mt-2">
+              <span class="badge bg-light text-success border border-success p-2 fs-6">
+                Official Order Reference: <span id="receiptOrderRef" class="fw-bold">NNIC-2026-0000</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Customer & Order Meta -->
+          <div class="row g-2 mb-3 bg-light p-3 rounded-3 small">
+            <div class="col-sm-6">
+              <div class="text-muted">Customer Name:</div>
+              <div class="fw-bold text-dark fs-6" id="receiptCustName">Customer Name</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Order Date:</div>
+              <div class="fw-bold text-dark" id="receiptOrderDate">--</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Contact / Email:</div>
+              <div class="text-dark" id="receiptContactInfo">--</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Fulfillment Option:</div>
+              <strong id="receiptFulfillment" class="text-uppercase text-primary">PICKUP</strong>
+            </div>
+          </div>
+
+          <!-- Itemized Breakdown Table -->
+          <div class="table-responsive mb-3">
+            <table class="table table-bordered table-sm align-middle mb-0">
+              <thead class="table-light small">
+                <tr>
+                  <th>Item / Service</th>
+                  <th class="text-center" style="width: 140px;">Size / Option</th>
+                  <th class="text-center" style="width: 70px;">Qty</th>
+                  <th class="text-end" style="width: 100px;">Unit Price</th>
+                  <th class="text-end" style="width: 110px;">Subtotal</th>
+                </tr>
+              </thead>
+              <tbody id="receiptItemsTableBody" class="small">
+                <!-- Dynamically populated from placed order items -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Financial Breakdown Summary -->
+          <div class="row justify-content-end mb-3">
+            <div class="col-md-6 col-sm-8">
+              <div class="p-3 bg-light rounded-3 small">
+                <div class="d-flex justify-content-between mb-1">
+                  <span class="text-muted">Items Subtotal:</span>
+                  <span class="fw-semibold text-dark" id="receiptSubtotal">₱0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1">
+                  <span class="text-muted">Local Delivery Fee:</span>
+                  <span class="fw-semibold" id="receiptDeliveryFee">₱0.00 (In-Store Pickup)</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1">
+                  <span class="text-muted">Payment Method:</span>
+                  <span class="fw-semibold text-dark" id="receiptPayment">GCash</span>
+                </div>
+                <hr class="my-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold fs-6 text-dark">Total Payable:</span>
+                  <span class="fw-bold fs-5 text-danger" id="receiptTotal">₱0.00</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="text-muted">Order Status:</span>
+                  <span class="badge bg-warning text-dark">Pending Verification</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="small text-secondary text-center mb-0">
+            You can monitor this order's progress in your <a href="account.html" class="fw-bold text-danger">Customer Account</a> or message our desk on the <a href="messages.html" class="fw-bold text-danger">Messages</a> page.
+          </p>
+        </div>
+        <div class="modal-footer bg-light">
+          <button type="button" class="btn btn-secondary btn-sm" onclick="window.print()">
+            <i class="bi bi-printer me-1"></i> Print Receipt
+          </button>
+          <a href="account.html" class="btn btn-nnic-primary btn-sm">Go to My Orders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5 col-md-6">
+          <h5 class="text-white fw-bold mb-2">NNic Prints &amp; Crafts</h5>
+          <p class="mb-3">
+            Your premier destination for reliable photocopying, rush photo ID sets, document printing, and personalized keepsakes while empowering homegrown micro-enterprises in Samal Island.
+          </p>
+          <div class="small text-secondary">
+            <i class="bi bi-geo-alt-fill text-danger me-1"></i> Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-white fw-bold mb-2">Quick Links</h5>
+          <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a href="services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Services &amp; Pricing</a></li>
+            <li><a href="shop.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Product Shop</a></li>
+            <li><a href="featured.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Hot &amp; Featured</a></li>
+            <li><a href="customer-services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Customize Services</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="text-white fw-bold mb-2">Business Coordinates</h5>
+          <div class="d-flex flex-column gap-2">
+            <p class="mb-0">
+              <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+              <span>Prk. 1-B, Brgy. Mambago-B, IGACOS</span>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-envelope-fill text-danger me-2"></i>
+              <a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-facebook text-danger me-2"></i>
+              <span>Facebook: NNic Prints &amp; Crafts</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+        <div>&copy; 2026 NNic Prints &amp; Crafts. All Rights Reserved.</div>
+        <div>Island Garden City of Samal, Davao del Norte</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

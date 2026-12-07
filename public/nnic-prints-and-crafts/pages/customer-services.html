@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NNic Prints & Crafts - Dedicated Customize Services for printing, photocopying, rush photo ID, stickers, and add-ons.">
+  <title>Customize Services | NNic Prints &amp; Crafts</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts: Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Info Bar -->
+    <!-- Top Info Bar -->
+  <aside class="top-bar" aria-label="Business Contact Info">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <div>
+        <i class="bi bi-geo-alt-fill text-danger me-1" aria-hidden="true"></i>
+        <span>Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)</span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-envelope-fill text-danger me-1" aria-hidden="true"></i><a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a></span>
+        <span class="text-secondary d-none d-sm-inline">|</span>
+        <span class="d-none d-sm-inline"><i class="bi bi-facebook text-danger me-1" aria-hidden="true"></i>Facebook: NNic Prints &amp; Crafts</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+    <!-- Main Navigation Header -->
+  <header>
+    <nav class="navbar navbar-expand-xl navbar-custom sticky-top" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Official Brand Title -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+          <span>NNic Prints &amp; Crafts <small>Island Garden City of Samal</small></span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-xl-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services &amp; Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="featured.html">Hot &amp; Featured</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="customer-services.html">Customize Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ai-chat.html">AI Assistant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="messages.html">
+                <i class="bi bi-chat-dots me-1"></i>Messages
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="account.html">My Account</a>
+            </li>
+            <!-- Cart Button -->
+            <li class="nav-item ms-xl-2 my-2 my-xl-0">
+              <a href="cart.html" class="btn btn-nnic-primary btn-sm position-relative">
+                <i class="bi bi-cart3"></i> Cart
+                <span class="badge-cart">0</span>
+              </a>
+            </li>
+            <!-- Sign In / Register Button -->
+            <li class="nav-item nav-auth-container ms-xl-2 my-2 my-xl-0">
+              <a href="../login.html" class="btn btn-outline-danger btn-sm">
+                <i class="bi bi-person-circle me-1"></i> Sign In / Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="py-5">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="section-header text-center mx-auto mb-4" style="max-width: 750px;">
+        
+        <h1 class="section-title">Printing Services Price Calculator</h1>
+        <p class="section-desc mx-auto">
+          Configure your printing job specifications, select verified brochure add-ons, and instantly preview an itemized cost estimate before adding it to your order.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-start">
+        
+        <!-- Calculator Inputs Column -->
+        <div class="col-lg-7">
+          <div class="calculator-box">
+            <h5 class="fw-bold mb-3 text-dark"><i class="bi bi-sliders text-danger me-2"></i>Job Configuration</h5>
+            
+            <form id="printingCalcForm" onsubmit="event.preventDefault();">
+              <!-- Service Category (SERVICE_CATEGORY) -->
+              <div class="mb-3">
+                <label for="calcServiceType" class="form-label fw-bold small">Service Category:</label>
+                <select class="form-select py-2" id="calcServiceType">
+                  <option value="Document Printing (A4)" selected>Document Printing (A4)</option>
+                  <option value="Photocopying (A4)">Photocopying (A4)</option>
+                  <option value="Rush Photo ID Package">Rush Photo ID Package</option>
+                  <option value="Instax-Inspired Photo Keepsakes">Instax-Inspired Photo Keepsakes</option>
+                  <option value="Personalized Stickers (A4 Sheet)">Personalized Stickers (A4 Sheet)</option>
+                  <option value="Thermal Document Lamination">Thermal Document Lamination</option>
+                  <option value="Digital Flatbed Scanning">Digital Flatbed Scanning</option>
+                  <option value="Photo Printing">Photo Printing</option>
+                  <option value="Personalized T-shirt Printing">Personalized T-shirt Printing</option>
+                  <option value="Custom Vinyl Car Decal">Custom Vinyl Car Decal</option>
+                </select>
+              </div>
+
+              <!-- Back to Back (BACK_TO_BACK: Yes or No - only applies to Document Printing and Photocopying) -->
+              <div class="mb-3" id="backToBackContainer">
+                <label for="calcBackToBack" class="form-label fw-bold small">Back-to-Back:</label>
+                <select class="form-select py-2" id="calcBackToBack">
+                  <option value="No" selected>No</option>
+                  <option value="Yes">Yes</option>
+                </select>
+                <div class="form-text text-muted">Back-to-back duplex option applies only to Document Printing and Photocopying.</div>
+              </div>
+
+              <!-- Quantity Input (QUANTITY) -->
+              <div class="mb-3">
+                <label for="calcCopies" class="form-label fw-bold small">Quantity (Pages / Sets / Sheets):</label>
+                <div class="input-group">
+                  <span class="input-group-text bg-white"><i class="bi bi-stack text-muted"></i></span>
+                  <input type="number" class="form-control" id="calcCopies" value="10" min="1" max="1000">
+                  <span class="input-group-text bg-light text-muted">units</span>
+                </div>
+              </div>
+
+              <!-- Personal Description (PERSONAL_DESCRIPTION) -->
+              <div class="mb-3">
+                <label for="calcPersonalDesc" class="form-label fw-bold small">Personal Description / Custom Specifications:</label>
+                <textarea class="form-control" id="calcPersonalDesc" rows="3" placeholder="Enter custom instructions, dimensions, paper type, layout details, or notes..."></textarea>
+              </div>
+
+              <!-- Reference Image / File (IMAGE_NAME) -->
+              <div class="mb-3">
+                <label for="calcImageFile" class="form-label fw-bold small">Upload Reference Design / File (Optional):</label>
+                <input type="file" class="form-control" id="calcImageFile" accept="image/*,.pdf,.doc,.docx">
+                <div class="form-text text-muted" id="calcImageNameDisplay">Select a file to attach with this custom order.</div>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+        <!-- Cost Summary Column -->
+        <div class="col-lg-5">
+          <div class="calc-summary-card shadow-sm sticky-top" style="top: 100px;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h5 class="fw-bold mb-0 text-dark"><i class="bi bi-receipt-cutoff text-danger me-2"></i>Live Cost Summary</h5>
+              <span class="badge bg-success">Automated</span>
+            </div>
+
+            <!-- Itemized Breakdown -->
+            <div class="mb-4">
+              <div class="small fw-bold text-uppercase text-muted mb-2">Itemized Breakdown:</div>
+              <ul class="list-unstyled p-0 mb-0" id="calcBreakdownList">
+                <!-- Populated dynamically by script.js -->
+              </ul>
+            </div>
+
+            <hr class="border-secondary opacity-25">
+
+            <!-- Estimated Total -->
+            <div class="d-flex justify-content-between align-items-baseline mb-4">
+              <div>
+                <div class="small text-muted fw-bold">ESTIMATED TOTAL:</div>
+                <div class="small text-secondary">*No hidden service charges</div>
+              </div>
+              <div class="calc-total-display" id="calcGrandTotal">₱0.00</div>
+            </div>
+
+            <!-- Action Buttons -->
+            <button class="btn btn-nnic-primary w-100 py-2 mb-2" id="addEstimateToCartBtn">
+              <i class="bi bi-cart-plus me-1"></i> Add Estimate to Cart
+            </button>
+            <a href="cart.html" class="btn btn-nnic-outline w-100 py-2">
+              <i class="bi bi-bag-check me-1"></i> Proceed to Cart &amp; Checkout
+            </a>
+
+            <div class="alert alert-info d-flex align-items-center gap-2 mt-4 mb-0 small p-2">
+              <i class="bi bi-info-circle-fill fs-5 text-danger"></i>
+              <div>This calculator estimates printing costs. You can transfer this job to the cart or consult our AI Assistant for bulk orders.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5 col-md-6">
+          <h5 class="text-white fw-bold mb-2">NNic Prints &amp; Crafts</h5>
+          <p class="mb-3">
+            Your premier destination for reliable photocopying, rush photo ID sets, document printing, and personalized keepsakes while empowering homegrown micro-enterprises in Samal Island.
+          </p>
+          <div class="small text-secondary">
+            <i class="bi bi-geo-alt-fill text-danger me-1"></i> Prk. 1-B, Brgy. Mambago-B, Island Garden City of Samal (IGACOS)
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-white fw-bold mb-2">Quick Links</h5>
+          <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+            <li><a href="services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Services &amp; Pricing</a></li>
+            <li><a href="shop.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Product Shop</a></li>
+            <li><a href="featured.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Hot &amp; Featured</a></li>
+            <li><a href="customer-services.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Customize Services</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small text-danger me-1"></i>Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="text-white fw-bold mb-2">Business Coordinates</h5>
+          <div class="d-flex flex-column gap-2">
+            <p class="mb-0">
+              <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+              <span>Prk. 1-B, Brgy. Mambago-B, IGACOS</span>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-envelope-fill text-danger me-2"></i>
+              <a href="mailto:nnicprintsandcraft@gmail.com">nnicprintsandcraft@gmail.com</a>
+            </p>
+            <p class="mb-0">
+              <i class="bi bi-facebook text-danger me-2"></i>
+              <span>Facebook: NNic Prints &amp; Crafts</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+        <div>&copy; 2026 NNic Prints &amp; Crafts. All Rights Reserved.</div>
+        <div>Island Garden City of Samal, Davao del Norte</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
